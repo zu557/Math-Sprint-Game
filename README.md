@@ -1,8 +1,5 @@
-Here is a `README.md` file for your Math Sprint Game's parent component code.
 
------
-
-# Math Sprint Game 🧠⏱️
+# Math Sprint Game 
 
 A fast-paced web-based math game built with React. Test your arithmetic skills and speed against the clock\! This application is designed to be a state management hub, controlling the flow between different game screens and managing game-wide data.
 
@@ -61,4 +58,4 @@ To run this project, you will need to have Node.js and npm (or yarn) installed.
     yarn start
     ```
 
-The game should now be running 
+Now the game should  be run.
